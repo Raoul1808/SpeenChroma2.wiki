@@ -22,6 +22,12 @@ This page will document all the chroma triggers, and will also include some exam
 
 *Extractable: whether this specific trigger can be extracted back from an srtb file with integrated triggers or not.
 
+## Comments
+
+Lines starting with `#` are not parsed and can be used as comments.
+
+Empty lines/lines with just whitespace are skipped, so feel free to put some space in your triggers file.
+
 ## Note Types
 
 Chroma triggers can be used on any of the following note types/elements:

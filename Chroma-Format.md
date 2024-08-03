@@ -9,16 +9,18 @@ This page will document all the chroma triggers, and will also include some exam
 
 ## Quick Trigger Reference Table
 
-| Trigger                             | Syntax                                                                         | Extractable[^1] |
-|-------------------------------------|--------------------------------------------------------------------------------|-----------------|
-| [Regular](#regular-trigger)         | `<note type> <start time> <end time> <start color> <end color>`                | Yes             | 
-| [Instant](#instant-trigger)         | `Instant <note type> <time> <color>`                                           | Yes             |
-| [Start](#start-trigger)             | `Start <note type> <color>`                                                    | Yes             |
-| [Set](#set-trigger)                 | `Set <name> <color>`                                                           | No              |
-| [Swap Instant](#swap-instant)       | `Swap Instant <time> <note type 1> <note type 2>`                              | No              |
-| [Swap Flash](#swap-flash)           | `Swap Flash <start time> <end time> <note type 1> <note type 2> <flash color>` | No              |
-| [Repeat](#repeat-blocks)            | *See [Repeat Blocks](#repeat-blocks) section*                                  | No              |
-| [EndRepeat](#repeat-blocks)         | *See [Repeat Blocks](#repeat-blocks) section*                                  | No              |
+| Trigger                             | Syntax                                                                         | Extractable* |
+|-------------------------------------|--------------------------------------------------------------------------------|--------------|
+| [Regular](#regular-trigger)         | `<note type> <start time> <end time> <start color> <end color>`                | Yes          | 
+| [Instant](#instant-trigger)         | `Instant <note type> <time> <color>`                                           | Yes          |
+| [Start](#start-trigger)             | `Start <note type> <color>`                                                    | Yes          |
+| [Set](#set-trigger)                 | `Set <name> <color>`                                                           | No           |
+| [Swap Instant](#swap-instant)       | `Swap Instant <time> <note type 1> <note type 2>`                              | No           |
+| [Swap Flash](#swap-flash)           | `Swap Flash <start time> <end time> <note type 1> <note type 2> <flash color>` | No           |
+| [Repeat](#repeat-blocks)            | *See [Repeat Blocks](#repeat-blocks) section*                                  | No           |
+| [EndRepeat](#repeat-blocks)         | *See [Repeat Blocks](#repeat-blocks) section*                                  | No           |
+
+*Extractable: whether this specific trigger can be extracted back from an srtb file with integrated triggers or not.
 
 ## Note Types
 
@@ -201,5 +203,3 @@ EndRepeat
 
 > [!IMPORTANT]
 > It is recommended to use a VERY ACCURATE time interval for maximum effectiveness. This means you will have to calculate the interval yourself.
-
-[^1]: Extractable: whether this specific trigger can be extracted back from an srtb file with integrated triggers or not.

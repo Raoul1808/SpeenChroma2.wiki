@@ -206,6 +206,9 @@ EndRepeat
 
 You can also nest repeat blocks (i.e: you can have repeat blocks inside other repeat blocks).
 
+> [!NOTE]
+> There is no upper limit to how deep nested repeat blocks can go, so long as the game can still load triggers and as long as you remember to close all loops with the `EndRepeat` instruction.
+
 Example:
 ```
 Repeat 3 interval 2.0

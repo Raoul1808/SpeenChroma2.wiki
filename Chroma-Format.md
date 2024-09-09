@@ -204,8 +204,33 @@ EndRepeat
 # NoteA 13.5 14.0 Blue DefaultNoteA
 ```
 
-> [!NOTE]
-> Nested repeat blocks are currently not supported. They will be added in a later update.
+You can also nest repeat blocks (i.e: you can have repeat blocks inside other repeat blocks).
+
+Example:
+```
+Repeat 3 interval 2.0
+Repeat 2 interval 0.25
+Instant NoteA 1.0 #ff0000
+Instant NoteA 1.125 #0000ff
+EndRepeat
+EndRepeat
+
+# The repeats above are equivalent to doing:
+# Instant NoteA 1.0 #ff0000
+# Instant NoteA 1.125 #ff0000
+# Instant NoteA 1.25 #ff0000
+# Instant NoteA 1.375 #ff0000
+
+# Instant NoteA 3.0 #ff0000
+# Instant NoteA 3.125 #ff0000
+# Instant NoteA 3.25 #ff0000
+# Instant NoteA 3.375 #ff0000
+
+# Instant NoteA 5.0 #ff0000
+# Instant NoteA 5.125 #ff0000
+# Instant NoteA 5.25 #ff0000
+# Instant NoteA 5.375 #ff0000
+```
 
 > [!IMPORTANT]
 > It is recommended to use a VERY ACCURATE time interval for maximum effectiveness. This means you will have to calculate the interval yourself.

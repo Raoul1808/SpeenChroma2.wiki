@@ -7,6 +7,20 @@ This page will document all the chroma triggers, and will also include some exam
 > [!IMPORTANT]
 > The entire format is CASE-INSENSITIVE. e.g: `NoteA`, `notea`, `NOTEA` and `nOtEa` are treated exactly the same.
 
+## File setup
+
+> [!TIP]
+>
+> TL;DR: If you have experience with speed triggers, the file setup and loading logic is identical to DTS, except that the file extension should be `.chroma` instead of `.speeds`. You can then skip this section.
+
+To begin writing chroma triggers, head over to your customs directory where the srtb file for your chart is located, create a new file named identically and change its extension to `.chroma`. For example, if you are adding chroma triggers to a chart whose srtb file is `NULCTRL.srtb`, you'll want to create a file named `NULCTRL.chroma`.
+
+For difficulty-specific triggers, simply append the name of the difficulty in all caps. For example, if you want different triggers of the easy and expert charts, right next to `NULCTRL.srtb` you should create 2 files named `NULCTRL_EASY.chroma` and `NULCTRL_EXPERT.chroma`.
+
+If, for example, you are charting an XD difficulty for NULCTRL and there is no `NULCTRL_XD.chroma` file but a `NULCTRL.chroma` file exists, triggers from this file will be loaded as fallback. If both `NULCTRL.chroma` and `NULCTRL_XD.chroma` exist, the difficulty-specific file will be loaded.
+
+When writing and loading chroma triggers from a file, you can use the Change Difficulty button in the editor to reload triggers.
+
 ## Quick Trigger Reference Table
 
 | Trigger                             | Syntax                                                                         | Extractable* |
